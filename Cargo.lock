@@ -277,7 +277,7 @@ dependencies = [
 
 [[package]]
 name = "dth-bondriver"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "cc",
  "dth-common",
@@ -292,7 +292,7 @@ dependencies = [
 
 [[package]]
 name = "dth-cli"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "clap",
  "dth-common",
@@ -312,11 +312,11 @@ dependencies = [
 
 [[package]]
 name = "dth-common"
-version = "2.0.0"
+version = "2.0.1"
 
 [[package]]
 name = "dth-log"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "env_logger",
  "jiff",
@@ -326,7 +326,7 @@ dependencies = [
 
 [[package]]
 name = "dth-proto"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "dth-common",
  "log",
@@ -336,7 +336,7 @@ dependencies = [
 
 [[package]]
 name = "dth10-backend"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "dth-common",
  "dth10-core",
@@ -346,7 +346,7 @@ dependencies = [
 
 [[package]]
 name = "dth10-core"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "aes",
  "cmac",
@@ -361,7 +361,7 @@ dependencies = [
 
 [[package]]
 name = "dth10-diag"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "clap",
  "dth-common",
@@ -376,7 +376,7 @@ dependencies = [
 
 [[package]]
 name = "dth10-usb"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "dth10-core",
  "log",
@@ -385,7 +385,7 @@ dependencies = [
 
 [[package]]
 name = "dth30-backend"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "dth-common",
  "dth30-core",
@@ -395,7 +395,7 @@ dependencies = [
 
 [[package]]
 name = "dth30-core"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "dth-common",
  "log",
@@ -404,7 +404,7 @@ dependencies = [
 
 [[package]]
 name = "dth30-diag"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "clap",
  "dth-log",
@@ -418,7 +418,7 @@ dependencies = [
 
 [[package]]
 name = "dth30-usb"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
  "dth-common",
  "dth30-core",
