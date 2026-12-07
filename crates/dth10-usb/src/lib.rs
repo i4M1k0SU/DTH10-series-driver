@@ -586,7 +586,8 @@ mod tests {
     #[test]
     fn supported_ids() {
         assert!(is_supported(0x0411, 0x0199));
-        // The successor models are listed too, as unverified models.
+        // The successor models are listed too, all but the DT-H71/U2 as
+        // unverified models.
         assert!(is_supported(0x0411, 0x01FF));
         assert!(is_supported(0x0411, 0x0200));
         assert!(is_supported(0x0411, 0x0202));
