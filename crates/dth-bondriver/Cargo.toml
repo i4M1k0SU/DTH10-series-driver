@@ -19,7 +19,7 @@ env_logger.workspace = true
 dth-log.workspace = true
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_System_LibraryLoader", "Win32_System_WindowsProgramming"] }
+windows-sys = { version = "0.101.0", features = ["Win32_Foundation", "Win32_System_LibraryLoader", "Win32_System_WindowsProgramming"] }
 
 [features]
 # `cargo test --features rtti-check`: a C++ test (tests/rtti_check.cpp, built
