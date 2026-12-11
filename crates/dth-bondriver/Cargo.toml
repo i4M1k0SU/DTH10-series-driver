@@ -29,5 +29,5 @@ rtti-check = []
 
 [build-dependencies]
 jiff.workspace = true
-cc = "1.12.0"
+cc = "1.13.0"
 winresource.workspace = true
