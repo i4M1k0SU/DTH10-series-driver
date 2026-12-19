@@ -10,7 +10,7 @@ repository.workspace = true
 [dependencies]
 dth-common.workspace = true
 log.workspace = true
-socket2 = "0.6.6"
+socket2 = "0.6.7"
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "0.101.0", features = ["Win32_Foundation", "Win32_Storage_FileSystem"] }
