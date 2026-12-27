@@ -12,7 +12,7 @@ env_logger.workspace = true
 
 [target.'cfg(unix)'.dependencies]
 # localtime_r(3) for the local offset from UTC.
-libc = "0.2.191"
+libc = "0.2.192"
 
 [target.'cfg(windows)'.dependencies]
 # GetTimeZoneInformation for the local offset from UTC.
